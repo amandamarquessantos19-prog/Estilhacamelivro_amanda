@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilhaça-me - Tahereh Mafi</title>
+    <style>
+        :root {
+            --azul-escuro: #0A2342;
+            --azul-medio: #2C5374;
+            --azul-claro: #6FA8DC;
+            --amarelo-destaque: #F9D348;
+            --preto-texto: #121212;
+            --branco-suave: #F8FBFD;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--branco-suave);
+            color: var(--preto-texto);
+            line-height: 1.6;
+        }
+
+        
+        header {
+            background: linear-gradient(135deg, var(--azul-escuro), var(--azul-medio));
+            color: white;
+            padding: 2rem 5%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-around;
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .header-texto h1 {
+            font-size: 2.5rem;
+            color: var(--amarelo-destaque);
+            margin-bottom: 0.8rem;
+        }
+
+        .header-texto p {
+            font-size: 1.2rem;
+            font-style: italic;
+            max-width: 500px;
+        }
+
+        .header-imagem img {
+            max-width: 220px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+            border: 3px solid var(--amarelo-destaque);
+        }
+
+        
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 5%;
+        }
+
+        section {
+            margin-bottom: 3.5rem;
+        }
+
+        h2 {
+            color: var(--azul-escuro);
+            border-left: 5px solid var(--amarelo-destaque);
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+    
+        .apresentacao p {
+            font-size: 1.1rem;
+            text-align: justify;
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(10, 35, 66, 0.1);
+        }
+
+        
+        .resumo p {
+            font-size: 1.1rem;
+            text-align: justify;
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(10, 35, 66, 0.1);
+        }
+
+        
+        .personagens-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        .card-personagem {
+            background-color: white;
+            width: 280px;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(10, 35, 66, 0.15);
+            border-top: 5px solid var(--azul-medio);
+            text-align: center;
+        }
+
+        .card-personagem h3 {
+            color: var(--azul-escuro);
+            margin: 1rem 0;
+        }
+
+        .card-personagem p {
+            font-size: 0.95rem;
+            text-align: justify;
+        }
+
+        
+        .linha-tempo {
+            
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+        }
+
+        .evento {
+            background-color: white;
+            padding: 1.2rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--amarelo-destaque);
+            box-shadow: 0 2px 6px rgba(10, 35, 66, 0.1);
+        }
+
+        .evento h4 {
+            color: var(--azul-medio);
+            margin-bottom: 0.5rem;
+        }
+
+       
+        .curiosidades-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+        }
+
+        .curiosidade {
+            background-color: white;
+            flex: 1 1 300px;
+            padding: 1.2rem;
+            border-radius: 8px;
+            border: 2px solid var(--azul-claro);
+            box-shadow: 0 2px 6px rgba(10, 35, 66, 0.1);
+        }
+
+        .curiosidade h4 {
+            color: var(--azul-escuro);
+            margin-bottom: 0.8rem;
+        }
+
+        
+        footer {
+            background-color: var(--azul-escuro);
+            color: white;
+            padding: 2rem 5%;
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            gap: 0.5rem;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            color: var(--branco-suave);
+        }
+
+        footer strong {
+            color: var(--amarelo-destaque);
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="header-texto">
+        <h1>Estilhaça-me</h1>
+        <p>"Eu passei a vida inteira tentando descobrir como ser humana, e ele passou a vida inteira descobrindo como sobreviver ao mundo. E de alguma forma, nós dois encontramos um ao outro."</p>
+    </div>
+    <div class="header-imagem">
+    
+        <img src="https://tavernadoslivros.com.br/wp-content/uploads/2025/09/livro-estilhaca-me.webp" alt="Livro 1 - Estilhaça-me" width="250"> 
+    </div>
+</header>
+
+<main>
+
+  
+    <section class="apresentacao">
+        <h2>Sobre a Obra</h2>
+        <p>
+    Estilhaça-me é o primeiro de uma série de livros escritos por Tahereh Mafi publicado pela primeira vez em novembro de 2011. Um livro com uma distopia hipnotizante que mistura elementos dos gêneros de ficção científica, distopia e romance young adult.
+        </p>
+    </section>
+    <br>
+
+
+<ul>
+
+<li><strong>Autora:</strong> Tahereh Mafi</li>
+
+<li><strong>Ano:</strong> 2011</li>
+
+<li><strong>Gênero:</strong> Ficção científica, distopia e Romance</li>
+
+<li><strong>Série:</strong> Shatter Me </li>
+
+<li><strong>Público:</strong> Young Adult</li>
+
+</ul>
+ <br>
+ <br>
+ <br>
+
+
+
+    <section class="resumo">
+        <h2>Resumo da História</h2>
+        <p>
+         O livro Estilhaça-me, de Tahereh Mafi, inicia a história de Juliette, uma jovem com um toque mortal. Ela vive isolada em um mundo distópico controlado pelo Restabelecimento, um regime autoritário que tomou o poder em meio ao colapso ambiental e social. Por causa de seu poder destrutivo, Juliette é vista como uma ameaça e mantida em cativeiro. A protagonista se sente sozinha e atormentada por seus próprios dons, sem saber se é uma arma ou uma vítima. Esse início estabelece o tom emocional e psicológico da narrativa.
+        
+    
+    <section class="personagens">
+        <br>
+        <br>
+        <br>
+        <h2>Personagens Principais</h2>
+        <div class="personagens-container">
+
+            <div class="card-personagem">
+                
+                <img src="https://i.redd.it/gpm8hibpfv1h1.jpeg" alt="Juliette Ferrars" width="80">
+                <h3>Juliette Ferrars</h3>
+                <p>
+                 Uma jovem de 17 assustada e com baixa autoestima, vítima de abusos, falta de amor e tratada como monstro a vida toda, aprisionada e mantida na prisão do reestabelecimento durante 264 dias.
+                </p>
+            </div>
+
+            <div class="card-personagem">
+                <img src="https://static.wikia.nocookie.net/shatterme/images/f/f1/Adam_Kent_by_PalinLineArt.jpg/revision/latest?cb=20250420225633" alt="Adam Kent" width="80">
+                <h3>Adam Kent</h3>
+                <p>
+                Conhecido de Juliette, soldado do reestabelecimento mas na verdade é um rebelde infiltrado, Que inicialmente é imune a dor do toque de Juliette, sendo também seu primeiro interesse amoroso.
+             </p>
+            </div>
+
+            <div class="card-personagem">
+                <img src="https://i.pinimg.com/236x/c1/1b/30/c11b3035da52a8d2d2249aaa0e9328cb.jpg?nii=t
+                " alt="Aaron Warner" width="80">
+                <h3>Aaron Warner</h3>
+                <p>
+                Líder do setor 45 do reestabelecimento, filho do comandante supremo, um dos personagens mais complexos da trama, chave importante para a destruição do regime e no final se torna o par romântico de Juliette.
+
+                </p>
+            </div>
+
+            <div class="card-personagem">
+                <img src="https://i.pinimg.com/736x/33/33/d2/3333d2c7dbe6894f6247e8171a0b7ce9.jpg" alt="Kenji Kishimoto" width="80">
+                <h3>Kenji Kishimoto</h3>
+                <p>
+               Soldado do reestabelecimento, companheiro e amigo de Adam Kent, Ao longo da trama se torna melhor amigo de Juliette, sarcástico, leal, atua como grande pilar para a evolução emocional da protagonista.
+
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section class="marcos">
+        <h2>Momentos Marcantes</h2>
+        <div class="linha-tempo">
+
+            <div class="evento">
+                <h4>Evento 1: Isolamento na Cela</h4>
+                <p>
+                Passou 264 dias presa em uma cela, escrevendo seus pensamentos confusos em um caderno — a única forma de não enlouquecer.  
+                </p>
+            </div>
+
+            <div class="evento">
+                <h4>Evento 2: Chegada de Adam</h4>
+                <p>
+                Ele é colocado na mesma cela e, pela primeira vez, Juliette percebe que pode tocar alguém sem causar danos.
+                </p>
+            </div>
+
+            <div class="evento">
+                <h4>Evento 3: Oferta de Warner</h4>
+                <p>
+                Ele propõe usar seu poder como arma para dominar a população, obrigando Juliette a escolher entre ser ferramenta ou lutar contra o sistema.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+   
+    <section class="curiosidades">
+        <h2>Curiosidades</h2>
+        <div class="curiosidades-container">
+
+            <div class="curiosidade">
+                <h4>Curiosidade 1</h4>
+                <p>
+                O livro usa frases riscadas e espaços vazios no texto, representando o caos e os pensamentos desorganizados da personagem.
+                </p>
+            </div>
+
+            <div class="curiosidade">
+                <h4>Curiosidade 2</h4>
+                <p>
+                A saga tem 6 livros, alguns contos e livros de antagonistas em desenvolvimento, já ultrapassou 15 milhões de cópias vendidas em todo o planeta.
+                </p>
+            </div>
+
+            <div class="curiosidade">
+                <h4>Curiosidade 3</h4>
+                <p>
+                Estilhaça-me teve adaptação confirmada por sua autora, para cinemas, pela Warner Bros
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+
+<footer>
+    <p><strong>Nome do Aluno:</strong> Amanda Marques</p>
+    <p><strong>Turma:</strong>2° ano C</p>
+    <p><strong>Disciplina:</strong> Complementação CH </p>
+    <p><strong>Data de Entrega:</strong> 26/06/2026</p>
+</footer>
+
+</body>
+</html>
